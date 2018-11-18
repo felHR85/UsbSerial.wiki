@@ -1,6 +1,6 @@
 ## Table of Contents
 [2.Getting started](https://github.com/felHR85/UsbSerial/wiki/2.-Getting-Started)\
-[3.Create UsbSerialDevice](https://github.com/felHR85/UsbSerial/wiki/Create-UsbSerialDevice)\
+[3.Create UsbSerialDevice](https://github.com/felHR85/UsbSerial/wiki/3.-Create-UsbSerialDevice)\
 [4.Asynchronous api](https://github.com/felHR85/UsbSerial/wiki/4.-Asynchronous-api)\
 [5.Synchronous api](https://github.com/felHR85/UsbSerial/wiki/5.-Synchronous-api)\
 [6.InputStream and OutputStream I/O](https://github.com/felHR85/UsbSerial/wiki/6.-InputStream-and-OutputStream-I-O)\
